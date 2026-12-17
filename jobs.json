@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 07:50",
+ "updated": "2026-12-17 10:29",
  "today": "2026-12-17",
  "focus": {
   "until": "2026-12-31",
@@ -587,6 +587,39 @@
    "french": "불어 우대 — 내 강점 (10/29 문단 160–165)",
    "score": 265,
    "detail": "cl_emb_fr__ec_9c_a0_ec_95_84_eb_b0_98-_eb_b3_b4_ec_a1_b0_ea_b5_90_ec_82_ac-_ec_b1_84_ec_9a_a9-_ea_b3_b5_ea_b3_a0",
+   "open_now": null,
+   "open_reason": ""
+  },
+  {
+   "key": "cl_fkcci:fkcci-2027-secretaire-general-h-f",
+   "kind": "french_org",
+   "title": "FKCCI 2027 - Secretary General",
+   "url": "https://www.fkcci.com/ko/actualites/n/news/fkcci-2027-secretaire-general-h-f.html",
+   "org": "FKCCI 2027",
+   "source": "한불상공회의소(FKCCI)",
+   "location": "서울",
+   "grade": null,
+   "posted": "2026-12-16",
+   "deadline": null,
+   "first_seen": "2026-12-17",
+   "level": "mid",
+   "info": false,
+   "intern": false,
+   "category": "",
+   "career": "졸업 후 3순위",
+   "star": true,
+   "star_reason": "불어 우대 — 내 강점",
+   "program": "프랑스계 기관 채용 (상공회의소·대사관·Business France 등)",
+   "lecture": "",
+   "refs": "",
+   "plan": "내 문서: 불어는 매일 쓰지만 급여가 낮고 정규직이 드묾. 상공회의소 인턴은 석사생 기준인 공고가 많음.",
+   "checks": [
+    "· 학력·경력 조건은 공고 확인"
+   ],
+   "opens": "",
+   "french": "불어 우대 — 내 강점 (10/29 문단 160–165)",
+   "score": 265,
+   "detail": "cl_fkcci_fkcci-2027-secretaire-general-h-f",
    "open_now": null,
    "open_reason": ""
   },
