@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 08:44",
+ "updated": "2026-12-31 10:08",
  "today": "2026-12-31",
  "focus": {
   "until": "2026-12-31",
@@ -112,6 +112,39 @@
    "detail": "io_interpol_interpol-91591148",
    "open_now": "intern",
    "open_reason": "인턴 — 재학생 가능 여부는 공고에서 확인"
+  },
+  {
+   "key": "mofa_unrecruit:35651",
+   "kind": "domestic_io_intern",
+   "title": "[국내][인턴십] 재단법인 보다나은미래를위한 반기문재단 인턴 모집 공고",
+   "url": "https://unrecruit.mofa.go.kr/new/community/notice_view.jsp?seq=35651",
+   "org": "외교부 국제기구인사센터",
+   "source": "외교부 국제기구인사센터",
+   "location": null,
+   "grade": null,
+   "posted": "2026-12-29",
+   "deadline": null,
+   "first_seen": "2026-12-31",
+   "level": "mid",
+   "info": false,
+   "intern": true,
+   "category": "",
+   "career": "인턴 후보 · 국내 국제기구",
+   "star": false,
+   "star_reason": "",
+   "program": "국내 소재 국제기구 인턴",
+   "lecture": "국내에 있는 UN·국제기구 사무소 인턴. 인턴·봉사단 경력(1번)이 없으면 수시채용(4번) 서류에서 떨어짐 — \"1번은 4번의 필수 값\".",
+   "refs": "10/15 강의자료 7–8쪽 · 11/05 문단 18",
+   "plan": "졸업 전후 국제기구 경력 1줄을 만드는 가장 가까운 길. UN 계열 기구면 우선.",
+   "checks": [
+    "· 재학생/졸업생 조건은 공고 확인"
+   ],
+   "opens": "",
+   "french": "",
+   "score": 340,
+   "detail": "mofa_unrecruit_35651",
+   "open_now": "intern",
+   "open_reason": "인턴 — 학부 재학생(마지막 학년 포함) 지원 가능"
   },
   {
    "key": "mofa_unrecruit:35642",
